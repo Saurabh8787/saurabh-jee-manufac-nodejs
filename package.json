@@ -1,0 +1,23 @@
+{
+  "name": "products-api",
+  "version": "1.0.0",
+  "description": "REST API for managing products with Prisma, Zod, and p-retry",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "migrate": "prisma migrate deploy",
+    "generate": "prisma generate"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.10.0",
+    "express": "^4.18.3",
+    "p-retry": "^4.6.2",
+    "zod": "^3.22.4"
+   
+  },
+  "devDependencies": {
+    "prisma": "^5.10.0",
+    "nodemon": "^3.1.0"
+  }
+}
