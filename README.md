@@ -1,4 +1,4 @@
-# Products API
+# Resilient Products API with Retry & Pricing Simulation
 
 A REST API to manage Products built with **Express**, **Prisma** (PostgreSQL), **Zod** validation, and **p-retry** for resilient pricing lookups.
 
